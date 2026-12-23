@@ -1,7 +1,7 @@
 url: https://licenses.kumoyami.com/v1/registry/token?service=registry.kumoyami.com&scope=repository:kumoyami:pull
 status: up
 code: 200
-responseTime: 489
-lastUpdated: 2026-12-22T03:41:30.750Z
+responseTime: 315
+lastUpdated: 2026-12-23T03:06:14.661Z
 startTime: 2026-11-12T09:24:40.536Z
 generator: Upptime <https://github.com/upptime/upptime>
